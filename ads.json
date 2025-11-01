@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Learn Bitcoin with Swan Bitcoin",
+    "description": "Start your Bitcoin journey with automatic savings and education.",
+    "url": "https://www.swanbitcoin.com/",
+    "affiliate": true,
+    "type": "exchange",
+    "enabled": false
+  },
+  {
+    "id": 2,
+    "title": "Secure Your Bitcoin with Ledger",
+    "description": "Hardware wallet security for your Bitcoin. Peace of mind guaranteed.",
+    "url": "https://www.ledger.com/",
+    "affiliate": true,
+    "type": "hardware",
+    "enabled": false
+  },
+  {
+    "id": 3,
+    "title": "Bitcoin Magazine Pro",
+    "description": "Premium Bitcoin news, analysis, and market insights.",
+    "url": "https://bitcoinmagazine.com/pro",
+    "affiliate": true,
+    "type": "education",
+    "enabled": false
+  }
+]

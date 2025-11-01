@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bitcoin Fixes This | The Answer to Everything</title>
+  <meta name="description" content="Bitcoin fixes this. Every problem, every question. Ask me anything and discover curated Bitcoin learning resources.">
+  <meta name="keywords" content="bitcoin, satire, education, cryptocurrency, learning, btc, blockchain, meme">
+  <meta name="author" content="Bitcoin Fixes This">
+  <link rel="canonical" href="https://bitcoinfixesthis.com/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bitcoinfixesthis.com/">
+  <meta property="og:title" content="Bitcoin Fixes This">
+  <meta property="og:description" content="Got a problem? Bitcoin fixes this. Ask any question and get the one true answer.">
+  <meta property="og:image" content="https://bitcoinfixesthis.com/og-image.png">
+  <meta property="og:site_name" content="Bitcoin Fixes This">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://bitcoinfixesthis.com/">
+  <meta name="twitter:title" content="Bitcoin Fixes This">
+  <meta name="twitter:description" content="Got a problem? Bitcoin fixes this. Ask any question.">
+  <meta name="twitter:image" content="https://bitcoinfixesthis.com/og-image.png">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>₿</text></svg>">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>₿itcoin Fixes This.</h1>
+      <p class="tagline">Ask me anything. The answer is always the same.</p>
+    </header>
+
+    <div class="chat-interface">
+      <form id="questionForm">
+        <label for="questionInput" class="visually-hidden">What's your problem?</label>
+        <input
+          type="text"
+          id="questionInput"
+          placeholder="What's your problem?"
+          required
+          autocomplete="off"
+          maxlength="200"
+        >
+        <button type="submit">Ask</button>
+      </form>
+
+      <div id="response" class="response hidden">
+        <p class="answer">Bitcoin fixes this.</p>
+        <div id="resource" class="resource"></div>
+        <div class="actions">
+          <button id="shareBtn" class="share-btn" title="Share this wisdom">Share</button>
+          <button id="againBtn" class="again-btn" title="Ask another question">Ask Again</button>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p class="links">
+        <a href="legal.html">Disclaimers</a> |
+        <a href="https://github.com/piksoul/bitcoin-fixes-this" target="_blank" rel="noopener">Source</a> |
+        <a href="#" id="statsLink">Stats</a>
+      </p>
+      <p class="disclaimer">Not financial advice. DYOR.</p>
+      <p class="credit">Made with ₿ in 2025</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+  <!-- Plausible Analytics - Privacy-friendly, no cookies -->
+  <script defer data-domain="bitcoinfixesthis.com" src="https://plausible.io/js/script.js"></script>
+</body>
+</html>
